@@ -12,8 +12,8 @@ import type {
   LibraryStatePayload,
   Staff,
   TransactionStatus,
-} from '../src/types/library';
-import { createInitialSnapshot, type DatabaseSnapshot } from './seed';
+} from '../../src/types/library.js';
+import { createInitialSnapshot, type DatabaseSnapshot } from './seed.js';
 
 export const BORROWING_PERIOD_DAYS = 14;
 export const MAX_BOOKS_PER_BORROWER = 5;

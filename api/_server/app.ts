@@ -12,7 +12,7 @@ import {
   updateBook,
   updateBorrower,
   updateCategory,
-} from './store';
+} from './store.js';
 
 const app = express();
 app.use(express.json({ limit: '1mb' }));

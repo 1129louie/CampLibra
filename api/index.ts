@@ -1,3 +1,3 @@
-import app from '../server/app';
+import app from './_server/app.js';
 
 export default app;

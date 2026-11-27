@@ -5,7 +5,7 @@ import type {
   Category,
   Staff,
   TransactionDetail,
-} from '../src/types/library';
+} from '../../src/types/library.js';
 
 export interface DatabaseSnapshot {
   categories: Category[];
